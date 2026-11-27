@@ -3,7 +3,7 @@
 My solutions to LeetCode's Top 150 Interview Questions.
 
 ## Progress: 77/150
-## Extra: 7
+## Extra: 8
 
 ### Array / String
 
@@ -147,3 +147,4 @@ My solutions to LeetCode's Top 150 Interview Questions.
 | # | Problem | Difficulty | Date |
 |---|---------|------------|------|
 | 70 | Climbing Stairs | Easy | November 26, 2026 |
+| 746 | Min Cost Climbing Stairs | Easy | November 26, 2026 |
