@@ -2,7 +2,7 @@
 
 My solutions to LeetCode's Top 150 Interview Questions.
 
-## Progress: 76/150
+## Progress: 77/150
 ## Extra: 7
 
 ### Array / String
@@ -140,3 +140,10 @@ My solutions to LeetCode's Top 150 Interview Questions.
 | 117 | Populating Next Right Pointers in Each Node II | Medium | October 21, 2026 |
 | 114 | Flatten Binary Tree to Linked List | Medium | November 18, 2026 |
 | 112 | Path Sum | Easy | November 18, 2026 |
+
+
+### 1D DP
+
+| # | Problem | Difficulty | Date |
+|---|---------|------------|------|
+| 70 | Climbing Stairs | Easy | November 26, 2026 |
