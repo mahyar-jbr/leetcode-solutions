@@ -3,7 +3,7 @@
 My solutions to LeetCode's Top 150 Interview Questions.
 
 ## Progress: 79/150
-## Extra: 9
+## Extra: 10
 
 ### Array / String
 
@@ -34,6 +34,7 @@ My solutions to LeetCode's Top 150 Interview Questions.
 | 28 | Find the Index of the First Occurrence in a String | Easy | Jan 14, 2026 |
 | 68 | Text Justification | Hard | Jan 14, 2026 |
 | 2942 | Find Words Containing Character | Easy | November 26, 2026 |
+| 1480 | Running Sum of 1d Array | Easy | November 27, 2026 |
 
 
 ### Two Pointers
