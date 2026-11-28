@@ -3,7 +3,7 @@
 My solutions to LeetCode's Top 150 Interview Questions.
 
 ## Progress: 79/150
-## Extra: 11
+## Extra: 12
 
 ### Array / String
 
@@ -159,3 +159,4 @@ My solutions to LeetCode's Top 150 Interview Questions.
 | # | Problem | Difficulty | Date |
 |---|---------|------------|------|
 | 64 | Minimum Path Sum | Medium | November 27, 2026 |
+| 1049 | Last Stone Weight II | Medium | November 28, 2026 |
