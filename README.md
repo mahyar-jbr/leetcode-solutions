@@ -2,7 +2,7 @@
 
 My solutions to LeetCode's Top 150 Interview Questions.
 
-## Progress: 78/150
+## Progress: 79/150
 ## Extra: 9
 
 ### Array / String
@@ -150,3 +150,10 @@ My solutions to LeetCode's Top 150 Interview Questions.
 | 70 | Climbing Stairs | Easy | November 26, 2026 |
 | 746 | Min Cost Climbing Stairs | Easy | November 26, 2026 |
 | 198 | House Robber | Medium | November 27, 2026 |
+
+
+### Multidimensional DP
+
+| # | Problem | Difficulty | Date |
+|---|---------|------------|------|
+| 64 | Minimum Path Sum | Medium | November 27, 2026 |
